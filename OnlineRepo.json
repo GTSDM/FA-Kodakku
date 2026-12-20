@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "Name": "深读商客奇谭 · 连通红绿区",
+    "Guid": "bee5b9dd-74f0-4cd1-9cfa-c1f52b0f1316",
+    "Version": "0.10.0.1",
+    "Author": "FA",
+    "Note": "DX11 绘图。绿色仅为当前已识别地面范围的空地，击退时为起点。自动TP默认关闭，先预览青色落点。全队统一可达鸭队序，自动TP需开启 FA Move。默认按 FA Move 已屏蔽水妖强制移动处理，未屏蔽时请关闭忽略强制行进。",
+    "TerritoryIds": [
+      1316
+    ],
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/bee5b9dd-74f0-4cd1-9cfa-c1f52b0f1316/69b856180fe1588d/MerchantsTale_Areas.cs",
+    "UpdateTime": "2026-12-20T13:06:24Z"
+  }
+]

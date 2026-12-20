@@ -10,5 +10,17 @@
     ],
     "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/bee5b9dd-74f0-4cd1-9cfa-c1f52b0f1316/69b856180fe1588d/MerchantsTale_Areas.cs",
     "UpdateTime": "2026-12-20T13:06:24Z"
+  },
+  {
+    "Name": "高贝扎歼殛战 · 红绿区与分工",
+    "Guid": "88f1c312-94c6-468b-87d1-1f80fa13d877",
+    "Version": "0.2.0.0",
+    "Author": "FA",
+    "Note": "DX11。默认无视击退位移。核爆按队序去无塔角，其余人去有塔角的塔外。青色为个人指路，绿色仅表示当前已识别地面空地。自动TP默认关闭，需开启 FA Move 并自行屏蔽击退。扇形、龙冲和换坦需手动。",
+    "TerritoryIds": [
+      1141
+    ],
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/88f1c312-94c6-468b-87d1-1f80fa13d877/e793e10a221351f7/GolbezEx_Areas.cs",
+    "UpdateTime": "2026-12-20T14:29:10Z"
   }
 ]

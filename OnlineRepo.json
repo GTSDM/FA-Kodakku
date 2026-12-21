@@ -24,15 +24,15 @@
     "UpdateTime": "2026-12-20T15:20:57Z"
   },
   {
-    "Name": "终极之战 · 机制提示与队序分工",
+    "Name": "终极之战 · 天体、锁链与队序分工",
     "Guid": "2b6be710-78c5-4d47-a775-84a521daec2d",
-    "Version": "0.1.1.0",
+    "Version": "0.2.0.0",
     "Author": "FA",
-    "Note": "默认仅提示。傲慢按统一队序分配点名，高优先级西、低优先级东，单人居中。支持预览和可选 TP。其他机制手动，战斗静默模式使用。",
+    "Note": "默认开启自动 TP，需 BPFA 战斗静默和防击退。全队统一优先级。红色天体、半场、锁链、星座塔及傲慢。缺员有空塔，其他机制手动。",
     "TerritoryIds": [
       998
     ],
-    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/2b6be710-78c5-4d47-a775-84a521daec2d/63c15fda04c11523/Endsinger_Areas.cs",
-    "UpdateTime": "2026-12-21T06:44:44Z"
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/2b6be710-78c5-4d47-a775-84a521daec2d/ed72ea95a1b490f7/Endsinger_Areas.cs",
+    "UpdateTime": "2026-12-21T07:38:26Z"
   }
 ]

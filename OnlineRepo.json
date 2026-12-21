@@ -38,14 +38,14 @@
   {
     "Name": "异闻阿罗阿罗岛 · 机制走位",
     "Guid": "20117c7d-4b22-49d1-b69e-81505ed4963d",
-    "Version": "0.1.0.2",
+    "Version": "0.1.0.4",
     "Author": "FA · 原作 Mao",
-    "Note": "猫猫窝打法，沿用可达鸭队序 MT / H1 / D1 / D2。老一默认融合法。\r\n新配置默认 FA Move TP，需要 /famove on。旧配置保留原移动方式。仅预览暂停移动与面向。\r\n海岸进战后跟随坦克，优先避险和分摊。开怪、打断、减伤和转场由队伍处理。鲸鱼水晶直达终点，缺事件时手动接管。\r\n海岸红色石区禁止落点，橙色为旋风前方预警，青色为落点。击退按已防位移处理。老二面向单独开启。",
+    "Note": "猫猫窝打法，沿用可达鸭队序 MT / H1 / D1 / D2。老一默认融合法。\r\n新配置默认 FA Move TP，需要 /famove on。旧配置保留原移动方式。仅预览暂停移动与面向。\r\n海岸脱战仍躲旋风，进战跟随坦克。愤怒之海不进泡，四颗水晶爆炸后直接踩塔。六连黄圈缺点名仍避险，分摊分散需手动确认。\r\n海岸红色石区禁止落点，橙色为旋风前方预警，青色为落点。击退按已防位移处理。老二面向单独开启。",
     "TerritoryIds": [
       1179,
       1180
     ],
-    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/20117c7d-4b22-49d1-b69e-81505ed4963d/bac437a79ca12eb6/AloaloIsland_AutoMove.cs",
-    "UpdateTime": "2026-12-21T19:31:04Z"
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/20117c7d-4b22-49d1-b69e-81505ed4963d/9c735d183898252f/AloaloIsland_AutoMove.cs",
+    "UpdateTime": "2026-12-21T20:16:53Z"
   }
 ]

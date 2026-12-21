@@ -26,13 +26,13 @@
   {
     "Name": "终极之战 · 天体、锁链与队序分工",
     "Guid": "2b6be710-78c5-4d47-a775-84a521daec2d",
-    "Version": "0.2.0.0",
+    "Version": "0.2.0.2",
     "Author": "FA",
-    "Note": "默认开启自动 TP，需 BPFA 战斗静默和防击退。全队统一优先级。红色天体、半场、锁链、星座塔及傲慢。缺员有空塔，其他机制手动。",
+    "Note": "默认开启自动 TP，需 BPFA 战斗静默和防击退。全队统一优先级。红色天体、半场、锁链、星座塔、傲慢、反诘、博爱、绝望轮唱、反讽双分摊和圆环预判。缺员有空塔，其他机制手动。",
     "TerritoryIds": [
       998
     ],
-    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/2b6be710-78c5-4d47-a775-84a521daec2d/ed72ea95a1b490f7/Endsinger_Areas.cs",
-    "UpdateTime": "2026-12-21T07:38:26Z"
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/2b6be710-78c5-4d47-a775-84a521daec2d/c472e19958066034/Endsinger_Areas.cs",
+    "UpdateTime": "2026-12-21T10:54:30Z"
   }
 ]

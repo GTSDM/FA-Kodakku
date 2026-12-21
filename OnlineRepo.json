@@ -36,16 +36,16 @@
     "UpdateTime": "2026-12-21T10:54:30Z"
   },
   {
-    "Name": "阿罗阿罗岛绘图+指路（自动移动版 · FA Move）",
+    "Name": "异闻阿罗阿罗岛 · 机制走位",
     "Guid": "20117c7d-4b22-49d1-b69e-81505ed4963d",
-    "Version": "0.0.1.7",
-    "Author": "Mao (AutoMove modified)",
-    "Note": "基于猫猫窝攻略 ;\r\n小怪 提供目标筛选功能, 默认开启, 可前往方法设置禁用.\r\n    ↑当前组小怪未击杀时, 下一组小怪目标不可选中(蟹老板组会在皮皮虾平A时放出).\r\n    ↑树人分组策略采用MMW攻略; 所有小怪在意外触发后均会强制放出目标选中.\r\nBoss 1 默认采用融合法, 可前往用户设置修改.\r\nBoss 2 提供面向修正功能，可前往用户设置启用.\r\nBoss 2 双光球+步进地火时可单独设置面向指示颜色深度.\r\n自动移动：\r\n    可选原生 MoveTo、PromeRotation GreenMove 或 FAMoveTP（按指路时间逐点传送）。\r\n    TP 与老二面向修正均需加载 FA Move 并输入 /famove on。面向开关独立于移动方式。\r\n    TP 默认保留当前高度，失败时取消本轮后续 TP。手动操作取消选项仅适用于原生走路。\r\n    默认关闭，请确认队伍顺序为 MT/H1/D1/D2 后再启用。",
+    "Version": "0.1.0.0",
+    "Author": "FA · 原作 Mao",
+    "Note": "猫猫窝打法，沿用可达鸭队序 MT / H1 / D1 / D2。老一默认融合法。\r\n新配置默认 FA Move TP，需要 /famove on。旧配置保留原移动方式。仅预览暂停移动与面向。\r\n小怪按实战读条避险，开怪、打断、减伤和转场由队伍处理。鲸鱼连续判定缺事件时手动接管。\r\n红色为已识别危险，青色为落点。击退按已防位移处理。老二面向单独开启。",
     "TerritoryIds": [
       1179,
       1180
     ],
-    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/20117c7d-4b22-49d1-b69e-81505ed4963d/5dbd565d4a9ff9c2/AloaloIsland_AutoMove.cs",
-    "UpdateTime": "2026-12-21T17:38:01Z"
+    "DownloadUrl": "https://raw.githubusercontent.com/GTSDM/FA-Kodakku/main/scripts/20117c7d-4b22-49d1-b69e-81505ed4963d/0f14eef975f2057b/AloaloIsland_AutoMove.cs",
+    "UpdateTime": "2026-12-21T18:23:47Z"
   }
 ]
